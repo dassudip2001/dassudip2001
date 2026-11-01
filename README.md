@@ -55,7 +55,7 @@ I'm a **Full-Stack AI Engineer** with 3+ years of experience building scalable w
 - Working daily with **Django, FastAPI, Celery, PostgreSQL, Nextjs, ChromaDB**, containerized and deployed on AWS/Azure
 
 
-### Software Developer — [Opezee](https://opezee.com)
+### Software Developer — [Opezee Pvt Ltd](https://opezee.com)
 **📅 Sep 2023 – April 2026** | Remote
 
 - Modernized the BOH Admin Panel (AngularJS + Laravel), cutting maintenance effort by ~30%
