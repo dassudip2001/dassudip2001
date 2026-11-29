@@ -103,7 +103,7 @@ I'm a **Full-Stack AI Engineer** with 3+ years of experience building scalable w
 | Badge | Certification |
 |:---:|:---|
 | ☁️ | **AWS Certified** |
-| ☁️ | **Microsoft Azure (1×)** |
+| ☁️ | **Microsoft Azure (2×)** |
 | 🥇 | **Oracle Certified (3×)** |
 | ⚙️ | **GitHub Actions Certified** — CI/CD Automation |
 | ⚛️ | **React Certified** |
