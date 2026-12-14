@@ -45,7 +45,7 @@ I'm a **Full-Stack AI Engineer** with 3+ years of experience building scalable w
 ## 💼 Professional Experience
  
 ### Full-Stack Software Engineer (AI & Automation) — ARP Softtech Pvt Ltd
-**📅 Jun 2026 – Present** | Remote
+**📅 Jun 2026 – Nov 2026** | Remote
  
 - Designing a secure RAG document-analysis pipeline for legal/professional document intelligence (LangChain, Qdrant/ChromaDB, enterprise access controls)
 - Building a proof-of-concept multi-assistant automation suite — role-based agents sharing a common knowledge layer (Node.js/NestJS, Python)
